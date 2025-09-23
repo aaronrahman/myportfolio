@@ -490,12 +490,12 @@ export default function Map() {
           {/* Paste your Instagram embed blocks here */} 
           <blockquote 
             className="instagram-media" 
-            data-instgrm-permalink="https://www.instagram.com/p/DMyeRfNtcCa/?utm_source=ig_embed&amp;utm_campaign=loading" 
+            data-instgrm-permalink="https://www.instagram.com/p/DKqH2DINVqC/?utm_source=ig_embed&amp;utm_campaign=loading" 
             data-instgrm-version="14" 
             style={{ maxWidth: "320px", width: "100%", margin: "auto" }} 
             > 
             <a 
-            href="https://www.instagram.com/p/DMyeRfNtcCa/?utm_source=ig_embed&amp;utm_campaign=loading" 
+            href="https://www.instagram.com/p/DKqH2DINVqC/?utm_source=ig_embed&amp;utm_campaign=loading" 
             target="_blank" 
             rel="noopener noreferrer" 
             > 
@@ -505,12 +505,12 @@ export default function Map() {
 
             <blockquote 
             className="instagram-media" 
-            data-instgrm-permalink="https://www.instagram.com/p/DKqH2DINVqC/?utm_source=ig_embed&amp;utm_campaign=loading" 
+            data-instgrm-permalink="https://www.instagram.com/p/DMyeRfNtcCa/?utm_source=ig_embed&amp;utm_campaign=loading" 
             data-instgrm-version="14" 
-            style={{ maxWidth: "320px", width: "100%", margin: "auto" }} 
+            style={{ maxWidth: "220px", width: "100%", margin: "auto" }} 
             > 
             <a 
-            href="https://www.instagram.com/p/POST_ID_2/" 
+            href="https://www.instagram.com/p/DMyeRfNtcCa/?utm_source=ig_embed&amp;utm_campaign=loading" 
             target="_blank" 
             rel="noopener noreferrer" 
             > 
@@ -520,12 +520,12 @@ export default function Map() {
             
             <blockquote 
             className="instagram-media" 
-            data-instgrm-permalink="https://www.instagram.com/p/DM1AjRpNa9P/?utm_source=ig_embed&amp;utm_campaign=loading" 
+            data-instgrm-permalink="https://www.instagram.com/p/DO2kF_CjfBo/?utm_source=ig_embed&amp;utm_campaign=loading" 
             data-instgrm-version="14" 
             style={{ maxWidth: "320px", width: "100%", margin: "auto" }}
              >
                <a
-                href="https://www.instagram.com/p/DM1AjRpNa9P/?utm_source=ig_embed&amp;utm_campaign=loading" 
+                href="https://www.instagram.com/p/DO2kF_CjfBo/?utm_source=ig_embed&amp;utm_campaign=loading" 
                 target="_blank" 
                 rel="noopener noreferrer" 
                 > 
