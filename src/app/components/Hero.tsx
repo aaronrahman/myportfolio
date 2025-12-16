@@ -34,7 +34,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.3, duration: 0.5 }}
         >
-          I'm an aspiring computational neuroscientist who has a lot of fun building!
+        I’m an aspiring computational neuroscientist who has fun building things!
         </motion.p>
 
         {/* Headshot as a "window" */}
