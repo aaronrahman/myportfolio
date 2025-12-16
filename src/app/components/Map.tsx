@@ -214,7 +214,7 @@ const locations: Location[] = [
     lat: 48.8575,
     lng: 2.3514,
     title: "Paris, France",
-    description: "",
+    description: "Have to find a photo for this then i can come back",
     images: ["/paris.jpg"], 
   },*/
 
@@ -262,7 +262,7 @@ const locations: Location[] = [
     lat: 50.0755,
     lng: 14.4378,
     title: "Prague, Czech Republic",
-    description: "Amazing city with endless possibilities!",
+    description: "Have to find a photo for this then i can come back",
     images: ["/prague.jpg"], 
   },*/
 
@@ -302,7 +302,7 @@ const locations: Location[] = [
     lat: 36.8969,
     lng: 30.7133,
     title: "Antalya, Turkey",
-    description: "Amazing city with endless possibilities!",
+    description: "Have to find a photo for this then i can come back",
     images: ["/antalya.jpg"],
   },*/
 
@@ -396,7 +396,6 @@ export default function Map() {
           atmosphereAltitude={0.25}
           pointsData={locations}
           backgroundColor="rgba(0,0,0,0)"
-          // ---- FIX: use (d: object) and cast inside to Location ----
           pointLat={(d: object) => (d as Location).lat}
           pointLng={(d: object) => (d as Location).lng}
           pointColor={() => "purple"}
@@ -418,7 +417,6 @@ export default function Map() {
             el.style.pointerEvents = "auto"; // allow clicks
             el.style.zIndex = "2"; // ensure above canvas
 
-            // note: these event handlers capture loc (cast) — same runtime behavior
             el.onmouseenter = () => setHoveredLocation(loc);
             el.onmouseleave = () => setHoveredLocation(null);
             el.onclick = () => setSelectedLocation(loc);
@@ -476,7 +474,6 @@ export default function Map() {
         )}
       </div>
 
-      {/* Instagram posts container */} 
       <div 
         style={{ 
           display: "flex", 
@@ -487,7 +484,6 @@ export default function Map() {
           maxWidth: "1000px", 
           }} 
           > 
-          {/* Paste your Instagram embed blocks here */} 
           <blockquote 
             className="instagram-media" 
             data-instgrm-permalink="https://www.instagram.com/p/DKqH2DINVqC/?utm_source=ig_embed&amp;utm_campaign=loading" 

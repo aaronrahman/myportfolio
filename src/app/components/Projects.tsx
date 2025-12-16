@@ -16,6 +16,20 @@ type Project = {
 
 const projects: Project[] = [
   { 
+    title: "Music Discovery System", 
+    description: "A personalized multi-stop trip planning app that recommends POIs using semantic embeddings and user taste vectors.", 
+    image: "/musicReccomendations.jpeg", 
+    tech: ["Python", "PyTorch", "HuggingFace Transformers", "ChromaDB", "Parquet"], 
+    details: "A scalable music recommender built over 550k+ songs, combining lyric embeddings with audio-style metadata for high-quality and explainable music discovery. The system uses a hybrid retrieval pipeline with vector similarity, metadata-based filtering, and diversity reranking, backed by a fault-tolerant embedding pipeline and a persistent vector database for reliable large-scale recommendations." 
+  },
+  { 
+    title: "Aaron's Travel Assistant", 
+    description: "A personalized multi-stop trip planning app that recommends POIs using semantic embeddings and user taste vectors.", 
+    image: "/travelApp.jpg", 
+    tech: ["Python", "FastAPI", "SQLite", "SentenceTransformers", "SwiftUI", "OSM API"], 
+    details: "A full-stack iOS app for planning optimized multi-stop trips with intelligent POI recommendations. Users can select or add locations, set start points via GPS or search, and generate routes ready for Google Maps navigation. The backend uses embedding-based similarity to model user taste and recommend POIs from OpenStreetMap data, exposed through FastAPI APIs and integrated with a SwiftUI frontend." 
+  },
+  { 
     title: "LockedIn", 
     description: "An all-in-one study app", 
     image: "/LockedIn.png", 
@@ -217,7 +231,7 @@ export default function Projects() {
                         flippedIndex === i ? "hidden" : "block"
                       }`}
                     >
-                      <Image src={project.image} width={280} height={150} alt={project.title} className="rounded-lg mb-4 shadow-md" />
+                      <Image src={project.image} width={210} height={300} alt={project.title} className="rounded-lg mb-4 shadow-md" />
                       <h3 className="text-lg font-semibold text-white">{project.title}</h3>
                       <p className="text-gray-300 mt-2">{project.description}</p>
                       <div className="flex flex-wrap justify-center gap-2 mt-3">
