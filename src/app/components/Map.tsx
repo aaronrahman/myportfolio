@@ -210,13 +210,7 @@ const locations: Location[] = [
     images: ["/puntaCana.jpg"], 
   },
 
-  /*{
-    lat: 48.8575,
-    lng: 2.3514,
-    title: "Paris, France",
-    description: "Have to find a photo for this then i can come back",
-    images: ["/paris.jpg"], 
-  },*/
+
 
   {
     lat: 51.5072,
@@ -230,7 +224,7 @@ const locations: Location[] = [
     lat: 64.1470,
     lng: -21.9408,
     title: "Reykjavík, Iceland",
-    description: "Iceland is my favourite place I've ever travelled to. The raw beauty of the country is unmatched to any location I've ever been to. All of the nature is untouched and non-commercialized. If you're at a landmark past 6PM, it's practically just you and the nature. Truly beautiful. I can't wait for my next trip back!",
+    description: "Iceland is my favourite country I've ever travelled to. The raw beauty of the country is unmatched to any location I've ever been to. All of the nature is untouched and non-commercialized. If you're at a landmark past 6PM, it's practically just you and the nature. Truly beautiful. I can't wait for my next trip back!",
     images: ["/reykjavik.jpg"], 
   },
 
@@ -307,7 +301,62 @@ const locations: Location[] = [
   },*/
 
 
+  {
+    lat: 25.0443,
+    lng: -77.3504,
+    title: "Nassau, The Bahamas",
+    description: "During Christmas break, I went to Nassau with my parents. The beaches were amazing, and the weather even better. The hospitality was also unmatched. Everyone was so kind.",
+    images: ["/nassau.jpeg"], 
+  },
+
+
+
+
+  {
+    lat: 41.8832,
+    lng: -87.6324,
+    title: "Chicago, United States of America",
+    description: "Wow Chiacago was nice. It's always so cool to experience a city you've heard so much about. Chicago makes me appreciate the busy city style with its beauty in the buildings and the design around the river. Overall an amazing city to walk around in.",
+    images: ["/chicago.jpeg"], 
+  },
+
+
   
+  {
+    lat: 43.7102,
+    lng: 7.2620,
+    title: "Nice, France",
+    description: "A beautiful modern city right on the sea. There's nice hills to hike up to see the city from above, and the view was beautiful. My favourite part was that they had a library shaped as a head, but replaced with a block (you should check it out)",
+    images: ["/nice.jpeg"], 
+  },
+
+
+  {
+    lat: 43.7384,
+    lng: 7.4246,
+    title: "Monaco",
+    description: "Monaco was a fascinating location. To have so much infrastructure in such a dense space really shows what humans are capable of. They have beautiful mountains to see the whole city from.",
+    images: ["/monaco.jpeg"], 
+  },
+
+
+  {
+    lat: 41.3874,
+    lng: 2.1686,
+    title: "Barcelona, Spain",
+    description: "So much art and skateboarding (some of my favourite things) all around Barcelona. The design of the city by Gaudi is unreal and a must see.",    
+    images: ["/barcelona.jpeg"], 
+  },
+
+ 
+
+  {
+    lat: 38.7223,
+    lng: -9.1393,
+    title: "Lisbon, Portugal",
+    description: "I spent so much time just sitting and soaking up the sun. My favourite part about Lisbon was the proximity to the airport. I walked there when I had to leave.",    
+    images: ["/lisbon.jpeg"], 
+  }
   
 ];
 
